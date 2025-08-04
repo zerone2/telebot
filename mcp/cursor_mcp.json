@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "supabase": {
+      "command": "wsl",
+      "args": [
+        "npx",
+        "-y",
+        "@supabase/mcp-server-supabase@latest",
+        "--project-ref=ueirstavhimiecuaspof"
+      ],
+      "env": {
+        "SUPABASE_ACCESS_TOKEN": "sbp_4aac849dabcc799d17dbc79ce1d8422fc15ed785"
+      }
+    },
+    "sequential-thinking": {
+      "command": "wsl",
+      "args": [
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ]
+    }
+  }
+} 
